@@ -1,9 +1,11 @@
 ---
 title: "Essential Security Configurations for Expo-Based Mobile Applications"
+seoTitle: "expo,security,react-native"
 datePublished: 2026-06-13T06:02:26.294Z
 cuid: cmqby7q7700010chr15cm5zzc
 slug: essential-security-configurations-for-expo-based-mobile-applications
 cover: https://cdn.hashnode.com/uploads/covers/63e656fec23c310c9a85dfa8/ad102fb5-cecd-4181-babe-5bad7e4fbdc0.jpg
+tags: app-development, react-native, security, expo, jailmonkey
 
 ---
 
