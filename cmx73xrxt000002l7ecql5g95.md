@@ -9,9 +9,9 @@ tags: ai, encryption, facial-recognition, hashing, aes-encryption, guardrails, d
 
 ---
 
- It's 2 a.m. and someone just dumped your production database.
+It's 2 a.m. and someone just dumped your production database.
 
-A year ago, for most apps (ours included), that dump held names, phone numbers and emails in plain text, ready to be sold or spammed. Under India's **DPDP Act**, that isn't just embarrassing anymore. It's a penalty of up to **₹250 crore**.
+A few month ago, for most apps (ours included), that dump held names, phone numbers and emails in plain text, ready to be sold or spammed. Under India's **DPDP Act**, that isn't just embarrassing anymore. It's a penalty of up to **₹250 crore**.
 
 So we rebuilt how personal data lives in two of our products:
 
